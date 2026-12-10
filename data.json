@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T10:40:33Z",
+  "lastUpdated": "2026-12-10T02:43:10Z",
   "lastSourceStatus": "مزامنة ميدانية (الجنوب والوسطى): الأمم المتحدة (غزة) (4) | أسواق خان يونس والوسطى (29 صنفاً) | المنافذ (29)",
   "outlets": [
     {
@@ -500,6 +500,11 @@
   ],
   "alerts": [
     {
+      "title": "[الأمم المتحدة (غزة)] غزة - أمطار الشتاء تفاقم معاناة النازحين ومسؤولة أممية تدعو إلى تسريع جهود التعافي",
+      "time": "8 ديسمبر 2026",
+      "body": "مع تجدد هطول الأمطار الغزيرة على قطاع غزة، تواجه مئات الآلاف من الأسر النازحة ظروفا إنسانية متزايدة الصعوبة، في ظل تهالك الخيام والدمار الواسع الذي لحق بالبنية التحتية، فيما تؤكد الأمم المتحدة ضرورة مواصلة تقديم المساعدات الإنسانية بالتوازي مع البدء في جهود ال..."
+    },
+    {
       "title": "[الأمم المتحدة (غزة)] الأمطار الغزيرة والفيضانات تفاقم الاحتياجات الإنسانية في غزة",
       "time": "7 ديسمبر 2026",
       "body": "حذر مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) من أن الأمطار الغزيرة التي هطلت خلال عطلة نهاية الأسبوع أدت إلى استمرار الفيضانات، وموجات جديدة من النزوح، وتزايد الاحتياجات الإنسانية في قطاع غزة."
@@ -568,11 +573,6 @@
       "title": "[Palestinian Central Bureau of Statistics] تحديث بيانات: State of Palestine: Prices of Basic Commodities in Gaza",
       "time": "9 نوفمبر 2026",
       "body": "The dataset contains information on the price of basic commodities in Gaza before and after hostilities."
-    },
-    {
-      "title": "[World Bank Group] تحديث بيانات: West Bank and Gaza - Economy and Growth",
-      "time": "27 أكتوبر 2026",
-      "body": "Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-west-bank-and-gaza) on HDX. Economic growth is..."
     }
   ],
   "rumors": [
