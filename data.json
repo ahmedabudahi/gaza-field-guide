@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T06:05:33Z",
+  "lastUpdated": "2027-01-01T19:39:21Z",
   "lastSourceStatus": "مزامنة ميدانية (الجنوب والوسطى): الأمم المتحدة (غزة) (4) | أسواق خان يونس والوسطى (29 صنفاً) | المنافذ (29)",
   "outlets": [
     {
@@ -500,6 +500,11 @@
   ],
   "alerts": [
     {
+      "title": "[الأمم المتحدة (غزة)] مزارعو غزة يعودون تدريجيا إلى أراضيهم الزراعية المتضررة",
+      "time": "31 ديسمبر 2026",
+      "body": "يستعيد المزارعون في قطاع غزة تدريجيا القدرة على زراعة مساحات محدودة من الأراضي الزراعية المتضررة، رغم الدمار الواسع الذي لحق بالبنية التحتية الزراعية خلال الحرب، واستمرار القيود المفروضة على الوصول إلى أراضيهم."
+    },
+    {
       "title": "[World Bank Group] تحديث بيانات: West Bank and Gaza - Economy and Growth",
       "time": "29 ديسمبر 2026",
       "body": "Contains data from the World Bank's [data portal](http://data.worldbank.org/). There is also a [consolidated country dataset](https://data.humdata.org/dataset/world-bank-combined-indicators-for-west-bank-and-gaza) on HDX. Economic growth is..."
@@ -568,11 +573,6 @@
       "title": "[الأمم المتحدة (غزة)] مسؤول أممي: مؤشرات أولية على إمكانية زيادة وصول الإمدادات الأساسية إلى غزة",
       "time": "14 ديسمبر 2026",
       "body": "اختتم توم فليتشر منسق الأمم المتحدة في حالات الطوارئ أسبوعا من المناقشات العملية حول الشرق الأوسط تحدث خلاله مع رئيس الوزراء الفلسطيني والتقى وزراء من الأردن وقطر والكويت والإمارات العربية المتحدة."
-    },
-    {
-      "title": "[Palestinian Central Bureau of Statistics] تحديث بيانات: State of Palestine: Prices of Basic Commodities in Gaza",
-      "time": "7 ديسمبر 2026",
-      "body": "The dataset contains information on the price of basic commodities in Gaza before and after hostilities."
     }
   ],
   "rumors": [
